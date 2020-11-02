@@ -3,7 +3,7 @@
 ## Research :
 
 This page will be used for 2 purposes(for now there are 2,this might be configured later):
-1. To deliver general information to others while improving the author's understanding about what has been studied. 
+1. To deliver general information to others while improving the author's conceptual/general understanding about what has been studied. 
 1. To keep certain details which are easy to forget but still useful in many times; such as GitBash commands , Wikidata SPARQL queries etc.
 
 ### 1- git/github : 
