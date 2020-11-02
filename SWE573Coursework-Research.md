@@ -1,0 +1,17 @@
+# Welcome to the swe573-coursework research wiki!
+
+## Research :
+
+This page will be used for 2 purposes(for now there are 2,this might be configured later):
+1. To deliver general information to others while improving the author's understanding about what has been studied. 
+1. To keep certain details which are easy to forget but still useful in many times; such as GitBash commands , Wikidata SPARQL queries etc.
+
+### 1- git/github : 
+Until now , I've used github for a single purpose : to commit and push within an IDE(which is IntelliJ). I did not have a general idea of what version control is in detail . After taking gitHub's tutorials and a fast-paced course in Udemy , I believe I have a certain understanding of what version control is , and how to use git effectively with it's properties such as :
+* What are branches and why we need them? Why it is the best practice to deploy your ,e.g. features , in a branch other than master/origin/main.
+* What are merge and rebase ,and how to use them appropriately 
+* Rebasing, stashing , tagging etc.
+
+### 2- Wikidata : 
+Ongoing...
+
