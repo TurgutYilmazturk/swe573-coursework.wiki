@@ -10,15 +10,15 @@ This page will be used for 2 purposes(for now there are 2,this might be configur
 Until now , I've used github for a single purpose : to commit and push within an IDE(which is IntelliJ). I did not have a general idea of what version control is in detail . After taking gitHub's tutorials and a fast-paced course in Udemy , I believe I have a certain understanding of what version control is , and how to use git effectively with it's properties such as :
 * What are branches and why we need them? Why it is the best practice to deploy your ,e.g. features , in a branch other than master/origin/main.
 * What are merge and rebase ,and how to use them appropriately 
-* Rebasing, stashing , tagging etc.
+* Rebasing, stashing , tagging etc.  
 Ongoing...
 ### 2- Wikidata : 
-A query example for cats:
-SELECT ?item ?itemLabel 
-WHERE 
-{
-  ?item wdt:P31 wd:Q146.
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
-}
+A query example for cats:  
+SELECT ?item ?itemLabel  
+WHERE   
+{  
+  ?item wdt:P31 wd:Q146.  
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }  
+}  
 Ongoing...
 
