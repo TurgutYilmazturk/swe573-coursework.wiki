@@ -12,7 +12,8 @@ Until now , I've used github for a single purpose : to commit and push within an
 * What are merge and rebase ,and how to use them appropriately 
 * Rebasing, stashing , tagging etc.  
 Ongoing...
-### 2- Wikidata : 
+### 2- Wikidata :  
+Wikidata toolkit for Java : https://github.com/Wikidata/Wikidata-Toolkit   
 A query example for cats:  
 SELECT ?item ?itemLabel  
 WHERE   
