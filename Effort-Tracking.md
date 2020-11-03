@@ -1,3 +1,4 @@
+# Effort Tracking
 This page will be used for effort tracking of what has been done throughout the week , each week . 
 
 ### Week1:  
