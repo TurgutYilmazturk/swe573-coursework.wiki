@@ -11,6 +11,12 @@ Until now , I've used github for a single purpose : to commit and push within an
 * What are branches and why we need them? Why it is the best practice to deploy your ,e.g. features , in a branch other than master/origin/main.
 * What are merge and rebase ,and how to use them appropriately 
 * Rebasing, stashing , tagging etc.  
+
+GitBash CL for branching and merging : 
+* git merge branch_name, for instance ; if we are currently in master , the branch_name will merge into master .   
+* git branch new_branch , creates a new branch .    
+* git checkout branch_name , switches the current branch to branch_name .  
+* git checkout -b branch_name , creates and switches to branch_name.  
 Ongoing...
 ### 2- Wikidata :  
 Wikidata toolkit for Java : https://github.com/Wikidata/Wikidata-Toolkit   
