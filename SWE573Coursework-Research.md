@@ -14,6 +14,7 @@ Until now , I've used github for a single purpose : to commit and push within an
 
 GitBash CL for branching and merging : 
 * git merge branch_name, for instance ; if we are currently in master , the branch_name will merge into master .   
+* git merge branch_name --no-ff , commiting with a message which can be edited through default text editor(for me , i assigned it as notepad++).
 * git branch new_branch , creates a new branch .    
 * git checkout branch_name , switches the current branch to branch_name .  
 * git checkout -b branch_name , creates and switches to branch_name.  
