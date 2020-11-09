@@ -6,5 +6,10 @@ This page will be used for effort tracking of what has been done throughout the 
 -Wikidata queries have been searched and still ongoing, some SPARQL syntax has been learned in order to build native queries likely to be needed in the near future. (2 hours)  
 -Assignment 1's duties which do not include above mentioned researchs , such as customizing labels and assigning issues to myself and close it up (half an hour) , creating a Wiki page for the course research (1 hour and still ongoing).  
 
--What is not completed ? Twitter developper account has not been confirmed yet , and one rejection was taken. ongoing...
+-What is not completed ? Twitter developper account has not been confirmed yet , and one rejection was taken. ongoing...   
  
+### Week2:  
+-Git and github research has improved at a level where complex rebase-merge operations can be tracked from oneline log and interventions according to this log can be configured.(3-4 hours)    
+-Requirement elicitation : Let's be honest on this one : Last year I should have learned what it really is and what is needed to be done to "elicitate" requirements , well , I did not learn . So I did some research what it really is and what questions are related to this process. (1-2 hours) 
+-Twitter developper account application is rejected again . I do not know whether it's 5th or 6th trial but this one is not going to work , obviously , so I should find another way . According to needs of our project description , I may try Reddit together with Wikidata since it is much easier to obtain a Reddit developper account.   
+Ongoing...
