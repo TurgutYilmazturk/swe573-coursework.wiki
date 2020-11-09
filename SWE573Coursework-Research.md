@@ -18,6 +18,9 @@ GitBash CL for branching and merging :
 * git branch new_branch , creates a new branch .    
 * git checkout branch_name , switches the current branch to branch_name .  
 * git checkout -b branch_name , creates and switches to branch_name.  
+* git branch -d branch_name , deletes the branch .   
+* git rebase --abort , aborts the rebasing operation in order to resolving conflicts in another way , this can be used when too many complications occured while doing rebasing.    
+* Fetching vs Pulling : Fetching for comparing data in remote and local without integrating the remote into the local , while pulling involves a merge remote into our local .   
 Ongoing...
 ### 2- Wikidata :  
 Wikidata toolkit for Java : https://github.com/Wikidata/Wikidata-Toolkit   
