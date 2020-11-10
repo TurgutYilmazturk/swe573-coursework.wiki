@@ -36,4 +36,11 @@ WHERE
 Ongoing...
 
 ### 3- Requirements Elicitation :  
+Simple non-academic explanation of why we do requirements elicitation : Do not waste of your time and also your stakeholders!  
+More academic explanation of what is requirements elicitation : [requirements elicitation is the practice of researching and discovering the requirements of a system from users, customers, and other stakeholders](https://en.wikipedia.org/wiki/Requirements_elicitation).   
+The questions about requirements elicitation can be derived from theese 3 questions:  
+* What is the scope of project?
+* What are the expectations of stakeholders and users ? Is the problem well defined for both sides ? 
+* What are the dynamics - statics of the requirements / the volaility of needs. 
+
 Ongoing...
