@@ -12,4 +12,9 @@ This page will be used for effort tracking of what has been done throughout the 
 -Git and github research has improved at a level where complex rebase-merge operations can be tracked from oneline log and interventions according to this log can be configured.(3-4 hours)      
 -Requirement elicitation : Let's be honest on this one : Last year I should have learned what it really is and what is needed to be done to "elicitate" requirements , well , I did not learn . So I did some research what it really is and what questions are related to this process. (1-2 hours)    
 -Twitter developper account application is rejected again . I do not know whether it's 5th or 6th trial but this one is not going to work , obviously , so I should find another way . According to needs of our project description , I may try Reddit together with Wikidata since it is much easier to obtain a Reddit developper account.     
-Ongoing...
+Ongoing...   
+
+### Week3:  
+-Reddit API calls are made . Reddit developper account is configured.(3-4 hours)   
+-Reddit understood. (1 hour)   
+-Reddit endpoints usage with Java wrapper is understood.(2 hours).   
