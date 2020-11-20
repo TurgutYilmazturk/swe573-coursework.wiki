@@ -21,8 +21,8 @@ GitBash CL for branching and merging :
 * git branch -d branch_name , deletes the branch .   
 * git rebase --abort , aborts the rebasing operation in order to resolving conflicts in another way , this can be used when too many complications occured while doing rebasing.    
 * Fetching vs Pulling : Fetching for comparing data in remote and local without integrating the remote into the local , while pulling involves a merge remote into our local . 
-* Stashing : Sometimes we are in a situation where our working directory is not ready to be committed , but we want to switch our branch to work something else . Stashing is related to this situation . Stashing takes the "dirty" stage , and saves it on a stack of unfinished changes so we can reapply them at any time ( and in any branch )   
-   
+* Stashing : Sometimes we are in a situation where our working directory is not ready to be committed , but we want to switch our branch to work something else . Stashing is related to this situation . Stashing takes the "dirty" stage , and saves it on a stack of unfinished changes so we can reapply them at any time ( and in any branch )    
+* git stash , git stash apply , git stash drop      
 Ongoing...
 ### 2- Wikidata :  
 Wikidata toolkit for Java : https://github.com/Wikidata/Wikidata-Toolkit   
