@@ -21,5 +21,5 @@ Ongoing...
 
 ### Week4 : 
 
--Mockups , requirement elicitations and specifications are done . (3 hours ) 
+-Mockups , requirement elicitations and specifications are done . (3 hours )      
 -Python , Django , HTML , CSS , JS with React are started to be learned. ( 4 hours )
