@@ -2,3 +2,4 @@
 ### [Effort Tracking](https://github.com/TurgutYilmazturk/swe573-coursework/wiki/Effort-Tracking#effort-tracking)
 ### [Requirement Elicitaton](https://github.com/TurgutYilmazturk/swe573-coursework/wiki/Requirement-Elicitation#requirement-elicitation)
 ### [Requirement Specifications](https://github.com/TurgutYilmazturk/swe573-coursework/wiki/Requirement-Specifications#requirement-specification)
+### [Mockups](https://github.com/TurgutYilmazturk/swe573-coursework/wiki/Mockups#mockups)
