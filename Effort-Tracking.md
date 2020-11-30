@@ -18,3 +18,8 @@ Ongoing...
 -Reddit API calls are made . Reddit developper account is configured.(3-4 hours)   
 -Reddit understood. (1 hour)   
 -Reddit endpoints usage with Java wrapper is understood.(2 hours).   
+
+### Week4 : 
+
+-Mockups , requirement elicitations and specifications are done . (3 hours ) 
+-Python , Django , HTML , CSS , JS with React are started to be learned. ( 4 hours )
