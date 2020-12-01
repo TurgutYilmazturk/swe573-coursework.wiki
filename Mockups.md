@@ -2,9 +2,16 @@
 
 Made by [balsamiq.cloud](https://balsamiq.cloud/)
 
-![login](https://user-images.githubusercontent.com/70952061/100561776-d4ce3b00-32ca-11eb-910b-b9559084f96c.png)
+![login](https://user-images.githubusercontent.com/70952061/100746732-28877400-33f2-11eb-8304-1f6ab0dce900.png)
 
-![home](https://user-images.githubusercontent.com/70952061/100564154-372a3a00-32d1-11eb-8381-76652550bbbf.png)
+![signup](https://user-images.githubusercontent.com/70952061/100746736-29b8a100-33f2-11eb-968b-cc5c30ce26f6.png)
+
+![main](https://user-images.githubusercontent.com/70952061/100746735-29200a80-33f2-11eb-9140-3d4a07ea5700.png)
+
+![History](https://user-images.githubusercontent.com/70952061/100746727-27564700-33f2-11eb-81fc-426dc004b1c0.png)
+
+
+
 
 
 
