@@ -23,3 +23,8 @@ Ongoing...
 
 -Mockups , requirement elicitations and specifications are done . (3 hours )      
 -Python , Django , HTML , CSS , JS with React are started to be learned. ( 4 hours )
+
+### Week5:     
+- Python , Django continues . ( 6 hours )    
+- PRAW is started to be learned . ( Python Wrapper for Reddit API calls inside the program ) . (1 hour)
+ 
