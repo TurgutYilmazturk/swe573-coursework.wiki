@@ -55,5 +55,8 @@ The questions about requirements elicitation can be derived from theese 3 questi
 * Django forms basics , form validation and model forms .   
 * Relative URLs with Templates and URL Template inheritance .   
 * Custom Template Filters ongoing ... 
-* Password and user models together with a user login and registration logic are learned.     
-Ongoing...
+* Password and user models together with a user login and registration logic are learned.    
+
+### 5-HTML-CSS-JavaScript-Jquery-Bootstrap :   
+ 
+Ongoing...  
