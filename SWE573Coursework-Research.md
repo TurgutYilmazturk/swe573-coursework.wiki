@@ -43,4 +43,17 @@ The questions about requirements elicitation can be derived from theese 3 questi
 * What are the expectations of stakeholders and users ? Is the problem well defined for both sides ? 
 * What are the dynamics - statics of the requirements / the volaility of needs. 
 
+### 4- Django :   
+* Starting a django project from a command line : django-admin startproject projectname   
+* Starting a django app from a command line : django-admin startapp appname   
+* URL mappings and settings configurations are made.    
+* Templates configurations from project.settings are made .   
+* Loading static files and configuring project.settings according to folder are made .   
+* Creating models and migrating them .   
+* Population scripts (faker)   
+* Model-Templates-View Paradigm   
+* Django forms basics , form validation and model forms .   
+* Relative URLs with Templates and URL Template inheritance .   
+* Custom Template Filters ongoing ... 
+* Password and user models together with a user login and registration logic are learned.     
 Ongoing...
