@@ -27,4 +27,9 @@ Ongoing...
 ### Week5:     
 - Python , Django continues . ( 6 hours )    
 - PRAW is started to be learned . ( Python Wrapper for Reddit API calls inside the program ) . (1 hour)
+
+### Week6:  
+-Django continues ... (many hours)
+-PRAW is learned. (2 hours)  
+
  
