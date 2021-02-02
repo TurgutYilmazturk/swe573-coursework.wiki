@@ -31,5 +31,3 @@ Ongoing...
 ### Week6:  
 -Django continues ... (many hours)
 -PRAW is learned. (2 hours)  
-
- 
